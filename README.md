@@ -9,6 +9,7 @@ Claude skills for writing YouTube Shorts content: hooks, stories, captions and p
 | hindi-shorts-hooks | 5 opening hooks (line + first frame) for Hindi/Hinglish Shorts, with one recommended |
 | shorts-story-script | Scene-by-scene Hindi Shorts scripts with per-channel rules |
 | my-voice-posts | Titles, descriptions, community posts and comments in my own Hinglish voice |
+| openverse-sounds | Finds free, commercially usable sound effects and music on Openverse, with licence check and credit lines |
 
 ## content-skills-artem (by Artem Novitckii, MIT License)
 
