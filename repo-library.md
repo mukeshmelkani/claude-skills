@@ -1,6 +1,7 @@
 # Repo library: 43 GitHub repos to service offers
 
 Saved 15 Dec 2026 from Corey Ganim's video "I investigated 43 open source Github repos that print $$$" (10 Dec 2026).
+All 43 repos are forked to github.com/mukeshmelkani (15 Dec 2026).
 Prices are his example fees, not proven earnings. Check each repo's licence before selling a service on it.
 
 | # | Service | Repo | Category | Example price | Buyer | Note |
@@ -17,7 +18,7 @@ Prices are his example fees, not proven earnings. Check each repo's licence befo
 | 10 | Owner dashboard | [metabase/metabase](https://github.com/metabase/metabase) | Data & operations | $2,500 + $400/mo | Distributors, service firms |  |
 | 11 | Searchable document archive | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Documents & admin | $2,000 + $200/mo | Accounting, property offices |  |
 | 12 | Invoices and overdue reminders | [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) | Documents & admin | $1,000 + $300/mo (check licence) | B2B distributors |  |
-| 13 | Trackable links and QR codes | [dubinc/dub](https://github.com/dubinc/dub) | Marketing & SEO | $500 + $250/mo | Real estate, home services |  |
+| 13 | Trackable links and QR codes | [dubinc/dub.link](https://github.com/dubinc/dub.link) | Marketing & SEO | $500 + $250/mo | Real estate, home services |  |
 | 14 | Win-back email campaigns | [knadh/listmonk](https://github.com/knadh/listmonk) | Marketing & SEO | $750 + $400/mo | Repeat-purchase businesses |  |
 | 15 | Social media scheduling | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Video & content | $250 + $500/mo | Gyms, salons, restaurants, realtors | Good fit |
 | 16 | Call transcripts and coaching | [m-bain/whisperX](https://github.com/m-bain/whisperX) | Sales & customers | $500 + $500/mo | Repair shops, home services |  |
