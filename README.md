@@ -26,3 +26,7 @@ Copied from https://github.com/artemnovitckii/content-skills. See `content-skill
 ## How to use
 
 Each skill is a folder with a `SKILL.md`. Upload the folder (zipped) as a skill in Claude, or copy it into `~/.claude/skills/`.
+
+## Repo library
+
+See [repo-library.md](repo-library.md): 43 GitHub repos from Corey Ganim's video, mapped to service offers.
